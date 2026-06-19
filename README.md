@@ -1,16 +1,103 @@
-# React + Vite
+# GitHub Profile Finder
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React-based web application that allows users to search for GitHub profiles using a username. The application fetches real-time data from the GitHub API and displays profile information in a clean and responsive interface.
 
-Currently, two official plugins are available:
+## Preview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The application allows users to search GitHub profiles and view profile information including avatar, followers, following, and repository statistics.
 
-## React Compiler
+![GitHub Profile Finder](./src/assets/output.png)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Features
 
-## Expanding the ESLint configuration
+- Search GitHub users by username
+- Display profile picture and basic details
+- View bio, followers, following, and repository count
+- Open GitHub profile directly in a new tab
+- Loading indicator while fetching data
+- Error handling for invalid usernames
+- Responsive design for different screen sizes
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Technologies Used
+
+- React
+- Vite
+- Tailwind CSS
+- Lucide React
+- GitHub REST API
+
+## Project Structure
+
+```text
+src
+│
+├── components
+│   ├── SearchBar.jsx
+│   ├── ProfileCard.jsx
+│   └── Loading.jsx
+│
+├── App.jsx
+├── main.jsx
+└── index.css
+```
+
+## Installation
+
+1. Clone the repository
+
+```bash
+git clone <repository-url>
+```
+
+2. Navigate to the project folder
+
+```bash
+cd github-profile-finder
+```
+
+3. Install dependencies
+
+```bash
+npm install
+```
+
+4. Start the development server
+
+```bash
+npm run dev
+```
+
+## How It Works
+
+1. Enter a GitHub username in the search bar.
+2. Click the Search button or press Enter.
+3. The application sends a request to the GitHub API.
+4. Profile information is fetched and displayed.
+5. If the username does not exist, an error message is shown.
+
+## Learning Outcomes
+
+This project helped in understanding:
+
+- React Components
+- Props and State Management
+- API Integration using Fetch
+- Conditional Rendering
+- Event Handling
+- Responsive UI Development
+
+## Future Improvements
+
+- Display user repositories
+- Dark mode support
+- Search history
+- Repository filtering
+- Profile statistics visualization
+
+## Screenshots
+
+Add screenshots of the application here.
+
+## License
+
+This project is created for learning and educational purposes.
